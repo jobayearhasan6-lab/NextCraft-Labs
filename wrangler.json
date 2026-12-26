@@ -6,5 +6,11 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS"
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "NEXTCRAFT_KV",
+      "id": "52f7194b8044eeb63691989cbfae1c"
+    }
+  ]
 }
