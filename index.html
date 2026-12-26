@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="bn" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#070b16" />
+  <title>NextCraft Labs — Smart AI Tools, Apps & Web Studio</title>
+  <meta name="description" content="NextCraft Labs builds smart AI tools, restaurant QR ordering systems, student learning apps, and high-performance websites." />
+  <meta property="og:title" content="NextCraft Labs — AI & Web Studio" />
+  <meta property="og:description" content="Smart AI tools, apps & websites built in public for study, work, and business." />
+  <meta property="og:image" content="/logo.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-grid"></div>
+  </div>
+
+  <!-- Top Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" id="brandTrigger" class="brand-btn" aria-label="NextCraft Labs">
+        <span class="brand-logo-wrap">
+          <img id="brandLogoImg" src="/logo.png" alt="NextCraft Labs Logo" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span id="brandNameText" class="brand-name">NextCraft Labs</span>
+          <span class="live-pill">
+            <span class="live-dot"></span>
+            <span id="headerBadgeText">BUILDING IN PUBLIC</span>
+          </span>
+        </span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <button type="button" class="nav-link active" data-tab="home" data-i18n="navHome">হোম</button>
+        <button type="button" class="nav-link" data-tab="products" data-i18n="navProducts">প্রোডাক্ট হাব</button>
+        <button type="button" class="nav-link" data-tab="lab" data-i18n="navLab">ল্যাব ও বিটা</button>
+        <button type="button" class="nav-link" data-tab="services" data-i18n="navServices">সার্ভিস</button>
+        <button type="button" class="nav-link" data-tab="contact" data-i18n="navContact">যোগাযোগ</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="langToggle" class="icon-pill" aria-label="Toggle language">
+          <span class="lang-label" id="langToggleLabel">BN | EN</span>
+        </button>
+        <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <svg id="themeIconSun" class="icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="themeIconMoon" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm desktop-cta" data-tab-jump="services" data-i18n="ctaHeader">প্রজেক্ট শুরু করুন</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-shell">
+    <!-- Loading Indicator -->
+    <div id="syncBanner" class="sync-banner hidden" role="status" aria-live="polite">
+      <span class="spinner-sm"></span>
+      <span data-i18n="syncing">সর্বশেষ আপডেট লোড হচ্ছে...</span>
+    </div>
+
+    <!-- TAB 1: HOME -->
+    <section id="view-home" class="tab-view active" aria-label="Home">
+      <div class="container">
+        <div class="hero-card glass-card">
+          <div class="hero-tag-pill">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+            <span id="heroTagText">NextCraft Labs • AI ও ওয়েব স্টুডিও</span>
+          </div>
+
+          <h1 id="heroTitleText" class="hero-title">পড়াশোনা, কাজ ও ব্যবসাকে সহজ করতে স্মার্ট AI টুলস ও ওয়েবসাইট</h1>
+          <p id="heroDescText" class="hero-desc">আমরা তৈরি করি অটোমেটেড AI অ্যাপ্লিকেশন, রেস্তোরাঁর QR অর্ডারিং সিস্টেম এবং আধুনিক ওয়েবসাইট।</p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" data-tab-jump="products">
+              <span data-i18n="exploreTools">সব প্রোডাক্ট দেখুন</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14m-6-6 6 6-6 6"></path>
+              </svg>
+            </button>
+            <button type="button" class="btn btn-glass" data-tab-jump="services">
+              <span data-i18n="startProject">প্রজেক্ট শুরু করুন</span>
+            </button>
+          </div>
+
+          <div id="homeStatsGrid" class="stats-grid"></div>
+        </div>
+
+        <!-- Featured Products -->
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="featuredTitle">আমাদের উদ্ভাবনী প্রোডাক্টস</h2>
+            <p class="section-sub" data-i18n="featuredSub">সরাসরি লাইভ ডেমো দেখুন বা নতুন বিটা ফিচার এক্সপ্লোর করুন</p>
+          </div>
+          <button type="button" class="text-link-btn" data-tab-jump="products">
+            <span data-i18n="seeAll">সব দেখুন</span>
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l6-6-6-6"></path>
+            </svg>
+          </button>
+        </div>
+        <div id="homeFeaturedGrid" class="cards-grid"></div>
+
+        <!-- Home Split: Build Log + Quick Poll -->
+        <div class="home-split">
+          <div class="glass-card panel-card">
+            <div class="panel-head">
+              <h3 class="panel-title" data-i18n="latestLogTitle">সর্বশেষ ল্যাব আপডেট</h3>
+              <button type="button" class="text-link-btn" data-tab-jump="lab" data-i18n="allLogs">সব লগ</button>
+            </div>
+            <div id="homeLatestLogs" class="mini-log-list"></div>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-head">
+              <h3 class="panel-title" data-i18n="pollTitle">কমিউনিটি পোল</h3>
+              <span class="chip chip-cyan" data-i18n="liveVote">লাইভ ভোট</span>
+            </div>
+            <div id="homePollBox"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PRODUCT HUB -->
+    <section id="view-products" class="tab-view" aria-label="Product Hub">
+      <div class="container">
+        <div class="page-intro">
+          <span class="chip chip-purple" data-i18n="hubChip">প্রোডাক্ট হাব</span>
+          <h2 class="page-title" data-i18n="productsHeading">আমাদের সব অ্যাপ ও AI টুলস</h2>
+          <p class="page-sub" data-i18n="productsSub">ব্যবসা, পড়াশোনা এবং দৈনন্দিন কাজের অটোমেশনের জন্য তৈরি লাইভ সলিউশন</p>
+        </div>
+
+        <div class="toolbar glass-card">
+          <div class="search-box">
+            <svg class="icon-sm search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input type="search" id="productSearchInput" class="search-input" placeholder="অ্যাপ খুঁজুন..." autocomplete="off" />
+          </div>
+          <div id="productFilterBar" class="filter-bar" role="tablist">
+            <button type="button" class="filter-chip active" data-cat="all" data-i18n="catAll">সবগুলো</button>
+            <button type="button" class="filter-chip" data-cat="business" data-i18n="catBusiness">বিজনেস</button>
+            <button type="button" class="filter-chip" data-cat="study" data-i18n="catStudy">পড়াশোনা</button>
+            <button type="button" class="filter-chip" data-cat="productivity" data-i18n="catProductivity">প্রোডাক্টিভিটি</button>
+          </div>
+        </div>
+
+        <div id="productsGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: LAB & BETA -->
+    <section id="view-lab" class="tab-view" aria-label="Lab and Beta Portal">
+      <div class="container">
+        <div class="page-intro">
+          <span class="chip chip-cyan" data-i18n="labChip">কমিউনিটি ও ল্যাব</span>
+          <h2 class="page-title" data-i18n="labHeading">বিল্ড লগ, পোল ও বিটা প্রোগ্রাম</h2>
+          <p class="page-sub" data-i18n="labSub">আমাদের প্রতিদিনের অগ্রগতি দেখুন, পরবর্তী টুলের জন্য ভোট দিন এবং বিটা টেস্টার হিসেবে যুক্ত হোন</p>
+        </div>
+
+        <div class="lab-layout">
+          <div class="lab-col">
+            <div class="glass-card panel-card">
+              <div class="panel-head">
+                <h3 class="panel-title" data-i18n="pollHeading">পরবর্তী টুল নির্বাচনে ভোট দিন</h3>
+                <span id="pollSyncBadge" class="chip chip-cyan" data-i18n="liveVote">লাইভ ভোট</span>
+              </div>
+              <div id="labPollBox"></div>
+            </div>
+
+            <div class="glass-card panel-card">
+              <div class="panel-head">
+                <h3 class="panel-title" data-i18n="betaTitle">Beta Tester হিসেবে যুক্ত হোন</h3>
+                <span class="chip chip-purple" data-i18n="earlyAccess">আর্লি অ্যাক্সেস</span>
+              </div>
+              <p class="form-helper" data-i18n="betaDesc">নতুন অ্যাপ পাবলিক লঞ্চের আগেই ফ্রি টেস্ট করুন এবং আপনার মতামত দিয়ে প্রোডাক্ট গড়তে সাহায্য করুন।</p>
+
+              <form id="betaForm" class="stack-form">
+                <div class="field">
+                  <label for="betaName" data-i18n="labelName">আপনার নাম</label>
+                  <input type="text" id="betaName" required maxlength="80" placeholder="যেমন: রাফি আহমেদ" />
+                </div>
+                <div class="field">
+                  <label for="betaContact" data-i18n="labelContactInfo">WhatsApp নম্বর বা ইমেইল</label>
+                  <input type="text" id="betaContact" required maxlength="100" placeholder="017XXXXXXXX বা email@example.com" />
+                </div>
+                <div class="field">
+                  <label for="betaProductSelect" data-i18n="labelSelectApp">কোন অ্যাপটি টেস্ট করতে চান?</label>
+                  <select id="betaProductSelect"></select>
+                </div>
+                <div class="field">
+                  <label for="betaNote" data-i18n="labelNote">আপনার আইডিয়া বা মন্তব্য (ঐচ্ছিক)</label>
+                  <textarea id="betaNote" rows="3" maxlength="500" placeholder="নতুন কী ফিচার থাকলে আপনার সবচেয়ে বেশি উপকার হবে?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="betaSubmitBtn">
+                  <span data-i18n="submitBeta">বিটা অ্যাক্সেস আবেদন করুন</span>
+                </button>
+                <div id="betaStatus" class="form-status hidden"></div>
+              </form>
+            </div>
+          </div>
+
+          <div class="lab-col">
+            <div class="glass-card panel-card">
+              <div class="panel-head">
+                <h3 class="panel-title" data-i18n="changelogTitle">ডেইলি বিল্ড লগ (Changelog)</h3>
+                <span class="chip chip-green">Live Log</span>
+              </div>
+              <div id="changelogTimeline" class="timeline"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: AGENCY & SERVICES -->
+    <section id="view-services" class="tab-view" aria-label="Agency and Services">
+      <div class="container">
+        <div class="page-intro">
+          <span class="chip chip-purple" data-i18n="srvChip">এজেন্সি ও সার্ভিস</span>
+          <h2 class="page-title" data-i18n="srvHeading">আপনার ব্যবসা বা আইডিয়ার জন্য কাস্টম অ্যাপ ও ওয়েবসাইট</h2>
+          <p class="page-sub" data-i18n="srvSub">দ্রুত, আধুনিক এবং মোবাইল-ফার্স্ট ওয়েব সলিউশন—Cloudflare এজের গতিতে</p>
+        </div>
+
+        <div id="servicesGrid" class="cards-grid"></div>
+
+        <!-- 3-Step Workflow -->
+        <div class="glass-card workflow-card">
+          <h3 class="panel-title" data-i18n="workflowTitle">আমাদের কাজের ধাপ</h3>
+          <div class="workflow-grid">
+            <div class="step-item">
+              <span class="step-num">01</span>
+              <h4 data-i18n="step1Title">আইডিয়া ও প্ল্যান</h4>
+              <p data-i18n="step1Desc">আপনার ব্যবসার প্রয়োজন বুঝে পরিষ্কার ডিজাইন ও ফিচার প্ল্যান তৈরি।</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">02</span>
+              <h4 data-i18n="step2Title">প্রোটোটাইপ ও বিল্ড</h4>
+              <p data-i18n="step2Desc">আধুনিক UI, দ্রুত পারফরম্যান্স ও অ্যাডমিন কন্ট্রোলসহ ডেভেলপমেন্ট।</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">03</span>
+              <h4 data-i18n="step3Title">লাইভ লঞ্চ ও সাপোর্ট</h4>
+              <p data-i18n="step3Desc">ক্লাউডে লাইভ ডিপ্লয়মেন্ট, ব্যবহারের গাইড এবং পরবর্তী সাপোর্ট।</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Order Form -->
+        <div id="serviceOrderCard" class="glass-card panel-card order-card">
+          <div class="panel-head">
+            <h3 class="panel-title" data-i18n="orderTitle">প্রজেক্ট অর্ডার / ইনকোয়ারি ফর্ম</h3>
+            <span class="chip chip-green" data-i18n="fastReply">দ্রুত রিপ্লাই</span>
+          </div>
+          <p class="form-helper" data-i18n="orderDesc">ফর্মটি পূরণ করলে আপনার অনুরোধ আমাদের ড্যাশবোর্ডে সেভ হবে এবং সাথে সাথে WhatsApp-এ সরাসরি কথা বলার অপশন পাবেন।</p>
+
+          <form id="serviceForm" class="stack-form">
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="srvName" data-i18n="labelName">আপনার নাম</label>
+                <input type="text" id="srvName" required maxlength="80" placeholder="আপনার পূর্ণ নাম" />
+              </div>
+              <div class="field">
+                <label for="srvContact" data-i18n="labelPhone">WhatsApp / ফোন নম্বর</label>
+                <input type="text" id="srvContact" required maxlength="80" placeholder="017XXXXXXXX" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="srvSelect" data-i18n="labelServiceType">কোন সার্ভিসটি প্রয়োজন?</label>
+              <select id="srvSelect"></select>
+            </div>
+            <div class="field">
+              <label for="srvDetails" data-i18n="labelProjectDetails">প্রজেক্ট সম্পর্কে সংক্ষেপে লিখুন</label>
+              <textarea id="srvDetails" rows="4" required maxlength="800" placeholder="আপনার ব্যবসা বা অ্যাপের আইডিয়া, সম্ভাব্য সময় ও বাজেট..."></textarea>
+            </div>
+            <label class="checkbox-row">
+              <input type="checkbox" id="srvOpenWa" checked />
+              <span data-i18n="openWaCheck">সাবমিট করার পর WhatsApp চ্যাট ওপেন করুন</span>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block" id="srvSubmitBtn">
+              <span data-i18n="submitOrder">অনুরোধ পাঠান</span>
+            </button>
+            <div id="serviceStatus" class="form-status hidden"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: CONTACT -->
+    <section id="view-contact" class="tab-view" aria-label="Contact">
+      <div class="container">
+        <div class="page-intro">
+          <span class="chip chip-cyan" data-i18n="contactChip">যোগাযোগ</span>
+          <h2 class="page-title" data-i18n="contactHeading">আমাদের সাথে সরাসরি কথা বলুন</h2>
+          <p class="page-sub" data-i18n="contactSub">নতুন টুলের আইডিয়া, কোলাবোরেশন বা প্রজেক্টের জন্য যেকোনো সময় মেসেজ দিন</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="glass-card panel-card">
+            <h3 class="panel-title" data-i18n="directChannels">সরাসরি যোগাযোগের মাধ্যম</h3>
+            <div id="contactChannelList" class="channel-list"></div>
+          </div>
+
+          <div class="glass-card panel-card">
+            <h3 class="panel-title" data-i18n="sendMsgTitle">দ্রুত মেসেজ পাঠান</h3>
+            <form id="contactForm" class="stack-form">
+              <div class="field">
+                <label for="contactName" data-i18n="labelName">আপনার নাম</label>
+                <input type="text" id="contactName" required maxlength="80" placeholder="আপনার নাম" />
+              </div>
+              <div class="field">
+                <label for="contactInfo" data-i18n="labelContactInfo">WhatsApp নম্বর বা ইমেইল</label>
+                <input type="text" id="contactInfo" required maxlength="100" placeholder="017XXXXXXXX বা ইমেইল" />
+              </div>
+              <div class="field">
+                <label for="contactTopic" data-i18n="labelTopic">বিষয়</label>
+                <input type="text" id="contactTopic" maxlength="120" placeholder="যেমন: নতুন AI টুল আইডিয়া / কোলাবোরেশন" />
+              </div>
+              <div class="field">
+                <label for="contactMessage" data-i18n="labelMessage">বার্তা</label>
+                <textarea id="contactMessage" rows="4" required maxlength="800" placeholder="আপনার বার্তা লিখুন..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block" id="contactSubmitBtn">
+                <span data-i18n="sendMsgBtn">বার্তা পাঠান</span>
+              </button>
+              <div id="contactStatus" class="form-status hidden"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span id="footerBrandName" class="footer-logo-text">NextCraft Labs</span>
+        <span class="footer-sep">•</span>
+        <span id="footerLocation">ময়মনসিংহ, বাংলাদেশ</span>
+      </div>
+      <p class="footer-copy">© <span id="footerYear">2026</span> NextCraft Labs. Built on Cloudflare Edge.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button type="button" class="bnav-item active" data-tab="home">
+      <svg class="bnav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+      </svg>
+      <span data-i18n="bnavHome">হোম</span>
+    </button>
+    <button type="button" class="bnav-item" data-tab="products">
+      <svg class="bnav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+      </svg>
+      <span data-i18n="bnavProducts">প্রোডাক্ট</span>
+    </button>
+    <button type="button" class="bnav-item" data-tab="lab">
+      <svg class="bnav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+      </svg>
+      <span data-i18n="bnavLab">ল্যাব ও বিটা</span>
+    </button>
+    <button type="button" class="bnav-item" data-tab="services">
+      <svg class="bnav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+        <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+      </svg>
+      <span data-i18n="bnavServices">সার্ভিস</span>
+    </button>
+    <button type="button" class="bnav-item" data-tab="contact">
+      <svg class="bnav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span data-i18n="bnavContact">যোগাযোগ</span>
+    </button>
+  </nav>
+
+  <!-- Secret Admin Panel Modal -->
+  <div id="adminModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-sheet glass-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h2 id="adminModalTitle" class="modal-title">NextCraft Admin Panel</h2>
+          <span id="adminKvBadge" class="chip chip-amber">Checking KV...</span>
+        </div>
+        <button type="button" id="closeAdminBtn" class="icon-btn" aria-label="Close Admin">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Admin Login View -->
+      <div id="adminLoginView" class="admin-body">
+        <p class="form-helper">ওয়েবসাইটের প্রোডাক্ট, চেঞ্জলগ, পোল, সার্ভিস এবং ইনবক্স ম্যানেজ করতে আপনার Admin Password দিন।</p>
+        <form id="adminLoginForm" class="stack-form">
+          <div class="field">
+            <label for="adminPasswordInput">Admin Password</label>
+            <input type="password" id="adminPasswordInput" required autocomplete="current-password" placeholder="••••••••" />
+          </div>
+          <button type="submit" id="adminLoginSubmit" class="btn btn-primary btn-block">লগইন করুন</button>
+          <div id="adminLoginError" class="form-status error hidden"></div>
+        </form>
+      </div>
+
+      <!-- Admin Dashboard View -->
+      <div id="adminDashboardView" class="admin-body hidden">
+        <div class="admin-top-actions">
+          <button type="button" id="adminSaveAllBtn" class="btn btn-primary btn-sm">সব পরিবর্তন সেভ করুন (KV)</button>
+          <button type="button" id="adminReloadBtn" class="btn btn-glass btn-sm">রিফ্রেশ</button>
+          <button type="button" id="adminLogoutBtn" class="btn btn-danger-outline btn-sm">লগআউট</button>
+        </div>
+
+        <div id="adminKvWarning" class="alert-box hidden">
+          <strong>NEXTCRAFT_KV যুক্ত করা নেই:</strong> Cloudflare Dashboard &gt; Settings &gt; Bindings-এ <code>NEXTCRAFT_KV</code> নামে একটি KV Namespace যুক্ত না করলে পরিবর্তন স্থায়ীভাবে সেভ হবে না।
+        </div>
+
+        <div class="admin-tabs" role="tablist">
+          <button type="button" class="admin-tab active" data-atab="products">প্রোডাক্ট</button>
+          <button type="button" class="admin-tab" data-atab="lab">লগ ও পোল</button>
+          <button type="button" class="admin-tab" data-atab="services">সার্ভিস</button>
+          <button type="button" class="admin-tab" data-atab="settings">সেটিংস</button>
+          <button type="button" class="admin-tab" data-atab="inbox">ইনবক্স <span id="adminInboxCount" class="count-badge">0</span></button>
+        </div>
+
+        <!-- Admin Tab: Products -->
+        <div id="atab-products" class="admin-pane active">
+          <div class="admin-pane-head">
+            <h3>প্রোডাক্ট ম্যানেজার</h3>
+            <button type="button" id="newProductFormBtn" class="btn btn-primary btn-sm">+ নতুন প্রোডাক্ট</button>
+          </div>
+
+          <form id="adminProductForm" class="admin-form-box hidden">
+            <h4 id="adminProductFormTitle">নতুন প্রোডাক্ট যোগ করুন</h4>
+            <input type="hidden" id="apId" />
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="apName">অ্যাপের নাম *</label>
+                <input type="text" id="apName" required placeholder="যেমন: MenuMate AI" />
+              </div>
+              <div class="field">
+                <label for="apCategory">ক্যাটাগরি</label>
+                <select id="apCategory">
+                  <option value="business">বিজনেস (Business)</option>
+                  <option value="study">পড়াশোনা (Study)</option>
+                  <option value="productivity">প্রোডাক্টিভিটি (Productivity)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="apStatus">স্ট্যাটাস</label>
+                <select id="apStatus">
+                  <option value="live">LIVE</option>
+                  <option value="beta">BETA</option>
+                  <option value="progress">IN PROGRESS</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="apDemoUrl">লাইভ ডেমো URL</label>
+                <input type="url" id="apDemoUrl" placeholder="https://your-app.workers.dev/" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="apImageUrl">প্রিভিউ ছবি URL (Cloudinary লিংক — ঐচ্ছিক)</label>
+              <input type="url" id="apImageUrl" placeholder="https://res.cloudinary.com/..." />
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="apTaglineBn">ট্যাগলাইন (বাংলা) *</label>
+                <input type="text" id="apTaglineBn" required placeholder="এক লাইনে বাংলা বিবরণ" />
+              </div>
+              <div class="field">
+                <label for="apTaglineEn">Tagline (English)</label>
+                <input type="text" id="apTaglineEn" placeholder="Short English tagline" />
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="apDescBn">বিস্তারিত বিবরণ (বাংলা)</label>
+                <textarea id="apDescBn" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="apDescEn">Description (English)</label>
+                <textarea id="apDescEn" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="apFeatBn">মূল ফিচার — কমা দিয়ে (বাংলা)</label>
+                <input type="text" id="apFeatBn" placeholder="ফিচার ১, ফিচার ২, ফিচার ৩" />
+              </div>
+              <div class="field">
+                <label for="apFeatEn">Features — comma separated (EN)</label>
+                <input type="text" id="apFeatEn" placeholder="Feature 1, Feature 2, Feature 3" />
+              </div>
+            </div>
+            <label class="checkbox-row">
+              <input type="checkbox" id="apFeatured" />
+              <span>হোম পেজে ফিচার্ড প্রোডাক্ট হিসেবে দেখাবে</span>
+            </label>
+            <div class="admin-form-actions">
+              <button type="submit" class="btn btn-primary btn-sm">লিস্টে যুক্ত / আপডেট করুন</button>
+              <button type="button" id="cancelProductFormBtn" class="btn btn-glass btn-sm">বাতিল</button>
+            </div>
+          </form>
+
+          <div id="adminProductList" class="admin-list"></div>
+        </div>
+
+        <!-- Admin Tab: Changelog & Poll -->
+        <div id="atab-lab" class="admin-pane">
+          <div class="admin-form-box">
+            <h4>নতুন বিল্ড লগ (Changelog) যোগ করুন</h4>
+            <form id="adminLogForm" class="stack-form">
+              <div class="form-grid-3">
+                <div class="field">
+                  <label for="alVersion">ভার্সন</label>
+                  <input type="text" id="alVersion" required placeholder="v1.3" />
+                </div>
+                <div class="field">
+                  <label for="alDate">তারিখ</label>
+                  <input type="text" id="alDate" required placeholder="26 Dec 2026" />
+                </div>
+                <div class="field">
+                  <label for="alTag">ট্যাগ</label>
+                  <input type="text" id="alTag" required placeholder="Update / Launch" />
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="alTitleBn">শিরোনাম (বাংলা) *</label>
+                  <input type="text" id="alTitleBn" required />
+                </div>
+                <div class="field">
+                  <label for="alTitleEn">Title (English)</label>
+                  <input type="text" id="alTitleEn" />
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="alDescBn">বিবরণ (বাংলা)</label>
+                  <textarea id="alDescBn" rows="2"></textarea>
+                </div>
+                <div class="field">
+                  <label for="alDescEn">Description (English)</label>
+                  <textarea id="alDescEn" rows="2"></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-sm">বিল্ড লগ যুক্ত করুন</button>
+            </form>
+          </div>
+          <div id="adminLogList" class="admin-list"></div>
+
+          <div class="admin-form-box" style="margin-top:16px;">
+            <h4>কমিউনিটি পোল এডিট করুন</h4>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="apollQBn">প্রশ্ন (বাংলা)</label>
+                <input type="text" id="apollQBn" />
+              </div>
+              <div class="field">
+                <label for="apollQEn">Question (English)</label>
+                <input type="text" id="apollQEn" />
+              </div>
+            </div>
+            <div id="adminPollOptions" class="stack-form"></div>
+            <div class="admin-form-actions">
+              <button type="button" id="addPollOptionBtn" class="btn btn-glass btn-sm">+ পোল অপশন যোগ করুন</button>
+              <button type="button" id="applyPollBtn" class="btn btn-primary btn-sm">পোল আপডেট করুন</button>
+            </div>
+            <label class="checkbox-row" style="margin-top:10px;">
+              <input type="checkbox" id="resetPollVotesCheck" />
+              <span>পরবর্তী Save-এ বর্তমান লাইভ ভোটগুলো রিসেট (০) করে দাও</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Admin Tab: Services -->
+        <div id="atab-services" class="admin-pane">
+          <div class="admin-pane-head">
+            <h3>সার্ভিস ম্যানেজার</h3>
+            <button type="button" id="newServiceFormBtn" class="btn btn-primary btn-sm">+ নতুন সার্ভিস</button>
+          </div>
+
+          <form id="adminServiceForm" class="admin-form-box hidden">
+            <h4 id="adminServiceFormTitle">সার্ভিস যোগ / এডিট</h4>
+            <input type="hidden" id="asId" />
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="asBadgeBn">ব্যাজ (বাংলা)</label>
+                <input type="text" id="asBadgeBn" placeholder="জনপ্রিয়" />
+              </div>
+              <div class="field">
+                <label for="asBadgeEn">Badge (English)</label>
+                <input type="text" id="asBadgeEn" placeholder="Popular" />
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="asTitleBn">সার্ভিসের নাম (বাংলা) *</label>
+                <input type="text" id="asTitleBn" required />
+              </div>
+              <div class="field">
+                <label for="asTitleEn">Service Title (English)</label>
+                <input type="text" id="asTitleEn" />
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="asDescBn">বিবরণ (বাংলা)</label>
+                <textarea id="asDescBn" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="asDescEn">Description (English)</label>
+                <textarea id="asDescEn" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="asFeatBn">ফিচার — কমা দিয়ে (বাংলা)</label>
+                <input type="text" id="asFeatBn" />
+              </div>
+              <div class="field">
+                <label for="asFeatEn">Features — comma separated (EN)</label>
+                <input type="text" id="asFeatEn" />
+              </div>
+            </div>
+            <div class="admin-form-actions">
+              <button type="submit" class="btn btn-primary btn-sm">সার্ভিস যুক্ত / আপডেট করুন</button>
+              <button type="button" id="cancelServiceFormBtn" class="btn btn-glass btn-sm">বাতিল</button>
+            </div>
+          </form>
+
+          <div id="adminServiceList" class="admin-list"></div>
+        </div>
+
+        <!-- Admin Tab: Site Settings -->
+        <div id="atab-settings" class="admin-pane">
+          <form id="adminSettingsForm" class="stack-form admin-form-box">
+            <h4>ব্র্যান্ড, হিরো ও যোগাযোগ সেটিংস</h4>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="setBrandName">ব্র্যান্ডের নাম</label>
+                <input type="text" id="setBrandName" />
+              </div>
+              <div class="field">
+                <label for="setLogoUrl">লোগো URL</label>
+                <input type="text" id="setLogoUrl" placeholder="/logo.png" />
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="setHeroTagBn">হিরো ট্যাগ (বাংলা)</label>
+                <input type="text" id="setHeroTagBn" />
+              </div>
+              <div class="field">
+                <label for="setHeroTagEn">Hero Tag (English)</label>
+                <input type="text" id="setHeroTagEn" />
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="setHeroTitleBn">হিরো শিরোনাম (বাংলা)</label>
+                <textarea id="setHeroTitleBn" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="setHeroTitleEn">Hero Title (English)</label>
+                <textarea id="setHeroTitleEn" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="setHeroDescBn">হিরো বিবরণ (বাংলা)</label>
+                <textarea id="setHeroDescBn" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="setHeroDescEn">Hero Description (English)</label>
+                <textarea id="setHeroDescEn" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="setWhatsapp">WhatsApp নম্বর (কান্ট্রি কোডসহ, যেমন 88017...)</label>
+                <input type="text" id="setWhatsapp" />
+              </div>
+              <div class="field">
+                <label for="setEmail">ইমেইল</label>
+                <input type="email" id="setEmail" />
+              </div>
+            </div>
+            <div class="form-grid-3">
+              <div class="field">
+                <label for="setFacebook">Facebook URL</label>
+                <input type="url" id="setFacebook" />
+              </div>
+              <div class="field">
+                <label for="setYoutube">YouTube URL</label>
+                <input type="url" id="setYoutube" />
+              </div>
+              <div class="field">
+                <label for="setGithub">GitHub URL</label>
+                <input type="url" id="setGithub" />
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="setLocBn">অবস্থান (বাংলা)</label>
+                <input type="text" id="setLocBn" />
+              </div>
+              <div class="field">
+                <label for="setLocEn">Location (English)</label>
+                <input type="text" id="setLocEn" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-sm">সেটিংস অ্যাপ্লাই করুন (তারপর উপরে Save চাপুন)</button>
+          </form>
+        </div>
+
+        <!-- Admin Tab: Leads Inbox -->
+        <div id="atab-inbox" class="admin-pane">
+          <div class="admin-pane-head">
+            <h3>বিটা, সার্ভিস ও যোগাযোগ ইনবক্স</h3>
+            <div class="admin-form-actions">
+              <button type="button" id="refreshInboxBtn" class="btn btn-glass btn-sm">রিফ্রেশ</button>
+              <button type="button" id="clearInboxBtn" class="btn btn-danger-outline btn-sm">সব মুছুন</button>
+            </div>
+          </div>
+          <div id="inboxFilterBar" class="filter-bar" style="margin-bottom:12px;">
+            <button type="button" class="filter-chip active" data-ltype="all">সবগুলো</button>
+            <button type="button" class="filter-chip" data-ltype="beta">বিটা</button>
+            <button type="button" class="filter-chip" data-ltype="service">সার্ভিস</button>
+            <button type="button" class="filter-chip" data-ltype="contact">মেসেজ</button>
+          </div>
+          <div id="adminInboxList" class="admin-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/defaults.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
